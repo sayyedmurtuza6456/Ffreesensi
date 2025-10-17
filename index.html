@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Free Fire Sensitivity Settings</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: #222;
+        }
+        header {
+            background-color: #ff4d4d;
+            color: white;
+            padding: 20px 0;
+        }
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #ff9999;
+            color: white;
+        }
+        h2 {
+            color: #333;
+        }
+        p {
+            text-align: left;
+            max-width: 800px;
+            margin: 20px auto;
+            font-size: 16px;
+        }
+
+        .sensi-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+
+        .contact-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .contact, .paid {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: #fff;
+            padding: 10px 14px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+        }
+        .contact:hover, .paid:hover {
+            transform: translateY(-3px);
+            transition: transform 0.12s ease;
+        }
+        .phone-icon {
+            width: 36px;
+            height: 36px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: linear-gradient(135deg,#ff6b6b,#ff4d4d);
+            color: white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+            flex-shrink: 0;
+        }
+        .paid-icon {
+            width: 36px;
+            height: 36px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: linear-gradient(135deg,#ffd54f,#ffc107);
+            color: white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+            flex-shrink: 0;
+        }
+        .contact-text {
+            text-align: left;
+            line-height: 1;
+        }
+        .contact-text .label {
+            font-weight: 700;
+            font-size: 14px;
+            color: #333;
+        }
+        .contact-text .number {
+            font-size: 13px;
+            color: #666;
+        }
+        .copy-btn {
+            border: none;
+            background: #ff4d4d;
+            color: white;
+            padding: 8px 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-left: 12px;
+        }
+        .copy-btn:hover { opacity: 0.95; }
+
+        .toast {
+            position: fixed;
+            bottom: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0,0,0,0.8);
+            color: #fff;
+            padding: 10px 14px;
+            border-radius: 8px;
+            display: none;
+            z-index: 9999;
+            font-size: 14px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        @media (max-width: 640px) {
+            .contact, .paid { padding: 8px 10px; gap:8px; }
+            .phone-icon, .paid-icon { width:32px; height:32px; }
+            .copy-btn { padding:6px 8px; font-size:13px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Free Fire Sensitivity Settings – Real & Accurate</h1>
+    </header>
+
+    <main>
+        <!-- Top buttons -->
+        <div class="contact-section">
+            <!-- Paid Sensi -->
+            <a class="paid" href="https://sayyedmurtuza6456.github.io/Fxsensiweb/" target="_blank" aria-label="Paid Sensitivity">
+                <div class="paid-icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24">
+                        <path d="M12 .587l3.668 7.431 8.208 1.192-5.938 5.787 1.402 8.178L12 18.897l-7.34 3.86 1.402-8.178L.124 9.21l8.208-1.192z"/>
+                    </svg>
+                </div>
+                <div class="contact-text" style="margin-left:6px;">
+                    <div class="label">Paid Sensi</div>
+                </div>
+            </a>
+
+            <!-- Contact -->
+            <a class="contact" href="tel:7588573457" aria-label="Call 7588573457">
+                <div class="phone-icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #fff;">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.08 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12 1.05.36 2.08.72 3.07a2 2 0 0 1-.45 2.11L8.09 10.91a16 16 0 0 0 6 6l1-1.36a2 2 0 0 1 2.11-.45c.99.36 2.02.6 3.07.72A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                </div>
+
+                <div class="contact-text" style="margin-left:6px;">
+                    <div class="label">Contact for Settings</div>
+                    <div class="number">7588573457</div>
+                </div>
+            </a>
+
+            <button class="copy-btn" id="copyBtn" title="Copy number">Copy Number</button>
+        </div>
+
+        <!-- Image -->
+        <img src="https://i.supaimg.com/2c43bfe8-79b7-4b65-b2c1-678bb7ca4049.jpg" alt="Free Fire Sensitivity Settings" class="sensi-image">
+
+        <!-- Android Table -->
+        <div class="table-wrap">
+            <h2>Android Devices (DPI + Sensitivity)</h2>
+            <table>
+                <tr>
+                    <th>Brand</th>
+                    <th>Device Type</th>
+                    <th>DPI</th>
+                    <th>General</th>
+                    <th>Red Dot</th>
+                    <th>2x Scope</th>
+                    <th>4x Scope</th>
+                    <th>Sniper / AWM</th>
+                </tr>
+                <tr>
+                    <td>Samsung</td>
+                    <td>Low-End (A1–A5)</td>
+                    <td>480–500</td>
+                    <td>190–198</td>
+                    <td>190–198</td>
+                    <td>180–188</td>
+                    <td>160–172</td>
+                    <td>150–162</td>
+                </tr>
+                <tr>
+                    <td>Samsung</td>
+                    <td>Mid-End (A6–A10)</td>
+                    <td>520</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>190–195</td>
+                    <td>175–185</td>
+                    <td>165–175</td>
+                </tr>
+                <tr>
+                    <td>Vivo</td>
+                    <td>Low-End (Y1–Y21)</td>
+                    <td>480–500</td>
+                    <td>190–192</td>
+                    <td>190–192</td>
+                    <td>180–182</td>
+                    <td>160–162</td>
+                    <td>150–152</td>
+                </tr>
+                <tr>
+                    <td>Vivo</td>
+                    <td>High-End (V17–X80)</td>
+                    <td>520</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>190–195</td>
+                    <td>180–185</td>
+                    <td>170–175</td>
+                </tr>
+                <tr>
+                    <td>Realme</td>
+                    <td>Low-End (C1–C20, Narzo 10A)</td>
+                    <td>480–500</td>
+                    <td>190–198</td>
+                    <td>190–198</td>
+                    <td>180–188</td>
+                    <td>160–172</td>
+                    <td>150–162</td>
+                </tr>
+                <tr>
+                    <td>Realme</td>
+                    <td>High-End (X, 7–11, GT Series)</td>
+                    <td>520</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>190–195</td>
+                    <td>180–185</td>
+                    <td>170–175</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- iOS Table -->
+        <div class="table-wrap">
+            <h2>iOS Devices (Sensitivity Only – No DPI)</h2>
+            <table>
+                <tr>
+                    <th>iPhone Model</th>
+                    <th>General</th>
+                    <th>Red Dot</th>
+                    <th>2x Scope</th>
+                    <th>4x Scope</th>
+                    <th>Sniper / AWM</th>
+                </tr>
+                <tr>
+                    <td>iPhone SE / 6 / 7 / 8</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>185</td>
+                    <td>170</td>
+                    <td>160</td>
+                </tr>
+                <tr>
+                    <td>iPhone X / XR / XS / 11</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>190</td>
+                    <td>175</td>
+                    <td>165</td>
+                </tr>
+                <tr>
+                    <td>iPhone 11 Pro / Pro Max</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>192</td>
+                    <td>180</td>
+                    <td>170</td>
+                </tr>
+                <tr>
+                    <td>iPhone 12 / 12 Mini / 12 Pro / 12 Pro Max</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>195</td>
+                    <td>185</td>
+                    <td>175</td>
+                </tr>
+                <tr>
+                    <td>iPhone 13 / 13 Mini / 13 Pro / 13 Pro Max</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>195</td>
+                    <td>185</td>
+                    <td>175</td>
+                </tr>
+                <tr>
+                    <td>iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>195</td>
+                    <td>185</td>
+                    <td>175</td>
+                </tr>
+                <tr>
+                    <td>iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>195</td>
+                    <td>185</td>
+                    <td>175</td>
+                </tr>
+            </table>
+        </div>
+
+        <p>
+            <strong>Tips:</strong><br>
+            Android: Adjust DPI + sensitivity based on low/mid/high-end device performance.<br>
+            iOS: Only adjust in-game sensitivity; no DPI control.<br>
+            Always use High FPS mode for smooth gameplay.<br>
+            Sniper / AWM should be slightly lower for stable aiming.
+        </p>
+    </main>
+
+    <div class="toast" id="toast">Copied to clipboard</div>
+
+    <script>
+        // Copy-to-clipboard for the number
+        const copyBtn = document.getElementById('copyBtn');
+        const toast = document.getElementById('toast');
+        const phoneNumber = '7588573457';
+
+        copyBtn.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(phoneNumber);
+                showToast('Number copied: ' + phoneNumber);
+            } catch (err) {
+                const textarea = document.createElement('textarea');
+                textarea.value = phoneNumber;
+                document.body.appendChild(textarea);
+                textarea.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('Number copied: ' + phoneNumber);
+                } catch (err2) {
+                    showToast('Copy failed — use tel link to call');
+                }
+                document.body.removeChild(textarea);
+            }
+        });
+
+        function showToast(msg) {
+            toast.textContent = msg;
+            toast.style.display = 'block';
+            setTimeout(() => {
+                toast.style.display = 'none';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
